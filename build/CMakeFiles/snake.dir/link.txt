@@ -1,0 +1,1 @@
+/usr/bin/g++ CMakeFiles/snake.dir/src/apple.cpp.o CMakeFiles/snake.dir/src/main.cpp.o CMakeFiles/snake.dir/src/snake.cpp.o -o snake  -Wl,-rpath,/usr/local/lib /usr/local/lib/libraylib.so.5.5.0 -lGL -lglfw -lm 
